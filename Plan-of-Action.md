@@ -27,4 +27,4 @@ Continuously develop code
 
 Week - 4:
 
-Mock interview on the projects and feedback
+* Mock interview on the projects and feedback
